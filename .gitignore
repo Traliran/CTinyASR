@@ -1,0 +1,15 @@
+# Build output
+build/
+ctinyasr
+*.o
+*.a
+
+# Model and fetched artifacts
+build/models/
+build/models-cache/
+build/tinyasr/
+
+# Editor / OS
+*.swp
+*~
+.DS_Store

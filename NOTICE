@@ -1,0 +1,58 @@
+CTinyASR third-party components
+================================
+
+CTinyASR is licensed under the GNU General Public License v3.0 or later
+(GPL-3.0-or-later); see LICENSE. The following third-party components and
+models are downloaded and embedded into the binary at build time and remain
+under their original licenses.
+
+1. TinyASR library and INT4 models (en-ru-uk.tzf, tinylid.bin)
+--------------------------------------------------------------
+Source: https://github.com/dkaraush/tinyasr
+License: Apache License 2.0
+License text: https://github.com/dkaraush/tinyasr/blob/main/LICENSE
+Copyright: dkaraush
+
+The TinyASR models were trained primarily on YODAS v3 (ESPnet,
+https://huggingface.co/datasets/espnet/yodas3), which is licensed under
+Creative Commons Attribution 3.0 (CC BY 3.0).
+
+2. Silero VAD model (silero_vad.onnx)
+-------------------------------------
+Source: https://github.com/snakers4/silero-vad
+License: MIT License
+Copyright (c) 2020-present Silero Team
+
+3. Wayland protocol XML files (protocol/*.xml)
+----------------------------------------------
+Source: https://gitlab.freedesktop.org/wayland/wayland-protocols
+License: MIT / Expat License
+
+protocol/ext-data-control-v1.xml:
+Copyright (c) 2018 Simon Ser
+Copyright (c) 2019 Ivan Molodetskikh
+Copyright (c) 2024 Neal Gompa
+
+protocol/virtual-keyboard-unstable-v1.xml:
+Copyright (c) 2008-2011 Kristian Høgsberg
+Copyright (c) 2010-2013 Intel Corporation
+Copyright (c) 2012-2013 Collabora, Ltd.
+Copyright (c) 2018 Purism SPC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
